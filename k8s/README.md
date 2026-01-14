@@ -82,7 +82,7 @@ A seguir estão as descrições dos manifestos relacionados ao serviço `catalog
 | metadata.name | `catalog-config` |
 | metadata.namespace | `fcg-apps` |
 | metadata.labels | `app: catalog-api` |
-| data (principais chaves) | `ASPNETCORE_ENVIRONMENT: Development`, `Queues__Users__Commands: catalog.commands`, `Queues__Users__Events: catalog.events`, `Queues__Catalog__Commands: catalog.commands`, `Queues__Catalog__Events: catalog.events`, `Queues__Payments__Commands: payments.commands`, `Queues__Payments__Events: payments.events`, `Queues__Catalog__Commands: catalog.commands`, `Queues__Catalog__Events: catalog.events`, `RabbitMq__HostName: rabbitmq-service`, `Loki__Url: http://loki-service:3100`, `Jwt__Issuer: cloud-games`, `Jwt__Audience: cloud-games-audience`, `Jwt__ExpiryMinutes: 60` |
+| data (principais chaves) | `ASPNETCORE_ENVIRONMENT: Development`, `Queues__Users__Commands: users.commands`, `Queues__Users__Events: users.events`, `Queues__Catalog__Commands: catalog.commands`, `Queues__Catalog__Events: catalog.events`, `Queues__Payments__Commands: payments.commands`, `Queues__Payments__Events: payments.events`, `Queues__Notifications__Commands: notifications.commands`, `Queues__Notifications__Events: notifications.events`, `RabbitMq__HostName: rabbitmq-service`, `Loki__Url: http://loki-service:3100`, `Jwt__Issuer: cloud-games`, `Jwt__Audience: cloud-games-audience`, `Jwt__ExpiryMinutes: 60` |
 
 #### Service
 
