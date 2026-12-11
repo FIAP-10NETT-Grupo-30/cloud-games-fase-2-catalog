@@ -1,5 +1,3 @@
-<!-- readme-language: pt-BR -->
-
 # Tech Challenge - FIAP Cloud Games - 10NETT - Grupo 30 - Fase 2
 
 ![Build & Tests](https://github.com/FIAP-10NETT-Grupo-30/cloud-games-fase-2-catalog/actions/workflows/build-and-test.yml/badge.svg)
